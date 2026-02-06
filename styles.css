@@ -97,3 +97,24 @@ ul {
     margin-bottom: 8px;
     height: 128px;
 }
+
+/* QUOTE */
+.quote {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: flex-end;
+    color: #1F2937;
+    background-color: #E5E7EB;
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+.quote .phrase {
+    font-size: 36px;
+    font-weight: 300;
+    margin-bottom: 16px;
+}
+.quote .author {
+    font-size: 21px;
+    font-weight: 800;
+}
