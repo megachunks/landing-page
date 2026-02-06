@@ -115,3 +115,27 @@ ul {
     font-size: 21px;
     font-weight: 800;
 }
+
+/* CALL-TO-ACTION */
+.call-to-action {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.call-to-action .container {
+    background-color: #3882F6;
+    border-radius: 12px;
+    color: #FFFFFF;
+    display: flex;
+    height: 114px;
+    padding: 0 64px;
+    justify-content: space-between;
+    align-items: center;
+}
+.call-to-action .container button {
+    color: #FFFFFF;
+    background-color: #3882F6;
+    border: 2px #FFFFFF solid;
+    padding: 4px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+}
