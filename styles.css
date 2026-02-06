@@ -65,3 +65,35 @@ ul {
     text-align: center;
     align-content: center;
 }
+
+/* INFORMATION */
+.information {
+    text-align: center;
+    padding-top: 32px;
+    padding-bottom: 72px;
+}
+.information h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-bottom: 32px;
+
+}
+.information .cards-container {
+    display: flex;
+    gap: 48px;
+}
+.information .cards-container {
+    
+}
+.information .card {
+    width: 144px;
+    font-size: 13px;
+    color: #1F2937AA;
+}
+.information .card div{
+    border: 3px #3882F6 solid;
+    border-radius: 16px;
+    margin-bottom: 8px;
+    height: 128px;
+}
