@@ -139,3 +139,10 @@ ul {
     border-radius: 6px;
     font-weight: 600;
 }
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: #E5E7EB;
+    padding: 32px 0;
+}
