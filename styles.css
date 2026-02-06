@@ -5,11 +5,14 @@
     padding: 0;
 }
 header, .hero, .information, .quote, .call-to-action, footer {
-    padding: 0 64px;
+    padding: 16px 128px;
 }
+header, .hero, footer{
+    background-color: #1F2937;
+}
+
 /* HEADER */
 header {
-    background-color: #1F2937;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -27,4 +30,38 @@ ul {
     list-style: none;
     font-size: 18px;
     color: #E5E7EB;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    gap: 32px;
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+.hero div {
+    flex: 1;
+}
+.hero h1{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.hero p{
+    color: #E5E7EB;
+    margin-bottom: 8px;
+}
+.hero button {
+    color: #FFFFFF;
+    background-color: #3882F6;
+    border: none;
+    padding: 4px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+.hero .image-placeholder {
+    color: #ffffff;
+    background-color: #ffffff80;
+    text-align: center;
+    align-content: center;
 }
